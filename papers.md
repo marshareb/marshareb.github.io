@@ -3,45 +3,49 @@ layout: page
 title: Papers/Presentations
 permalink: /papers/
 ---
-Here are a collection of papers and presentations I've done over the years.
+My papers are also listed on [Google Scholar](https://scholar.google.com/citations?user=NVnKlRcAAAAJ&hl=en) and [arXiv](https://arxiv.org/search/math?searchtype=author&query=Reber,+J+M).
 
+## Preprints
 
-## Submitted
+<h3><a class="link-style" href="https://arxiv.org/abs/2609.23762">A finite Livshits theorem and local length spectrum rigidity (with Jonathan DeWitt, Spencer Durham, and Thomas Aloysius O'Hare)</a> [2026]</h3>
+<p>Suppose a negatively curved metric on a closed manifold has exponentially separated length spectrum. We use a finite version of the Livshits theorem to show that the set of lengths of closed geodesics, without multiplicity, determines the metric locally up to isometry.</p>
 
-<h3><a class = "link-style" href="https://arxiv.org/abs/2504.17153">On the creation of conjugate points for thermostats  (with Javier Echevarría Cuesta)</a> [2025] </h3>
-<p> We show that, on a closed Riemannian surface, the interior in a fine topology of the set of smooth functions on the unit tangent bundle for which the corresponding thermostat has no conjugate points is a subset of those functions for which the thermostat is projectively Anosov. Moreover, we prove that if a reversible thermostat is projectively Anosov, then its non-wandering set contains no conjugate points. </p>
+<h3><a class="link-style" href="https://arxiv.org/abs/2603.29155">Local smooth rigidity of Anosov diffeomorphisms in 𝕋³ (with Sebastián Pavez-Molina)</a> [2026]</h3>
+<p>We show that two smooth Anosov diffeomorphisms with matching periodic data are smoothly conjugate if both are sufficiently close to the same hyperbolic automorphism of the three-torus with a pair of nonreal eigenvalues.</p>
 
-<h3><a class = "link-style" href="https://arxiv.org/abs/2501.01923">Thermostats without conjugate points (with Javier Echevarría Cuesta)</a> [2025] </h3>
-<p> We generalize Hopf's theorem to thermostats: the total thermostat curvature of a thermostat without conjugate points is non-positive, and vanishes only if the thermostat curvature is identically zero. We further show that, if the thermostat curvature is zero, then the flow has no conjugate points, and the Green bundles collapse almost everywhere. Given a thermostat without conjugate points, we prove that the Green bundles are transversal everywhere if and only if it admits a dominated splitting. Finally, we provide an example showing that Hopf's rigidity theorem on the 2-torus cannot be extended to thermostats. It is also the first example of a thermostat with a dominated splitting which is not Anosov. </p>
-
-
-<h3><a class = "link-style" href="https://arxiv.org/abs/2409.20545">Marked length spectrum rigidity for Anosov magnetic surfaces (with Valerio Assenza, Jacopo de Simoi, and Ivo Terek)</a> [2024] </h3>
-<p> A generalization of Guillarmou, Lefeuvre, and Paternain to the setting of Anosov magnetic flows. </p>
-
+<h3><a class="link-style" href="https://arxiv.org/abs/2406.18735">Anosov magnetic flows on surfaces (with Yumin Shen)</a> [2024]</h3>
+<p>Using Wojtkowski's quotient bundle, we characterize when a magnetic flow on a closed oriented surface is Anosov. This work was part of the OSU Cycle Program.</p>
 
 ## Accepted/Published
 
-<h3><a class = "link-style" href="https://arxiv.org/abs/2309.10882"> A counterexample to marked length spectrum semi-rigidity (with Andrey Gogolev)</a> [2024] </h3>
-<p> Given a closed orientable negatively curved Riemannian surface, we show how to construct a perturbation such that each closed geodesic becomes longer, and yet there is no diffeomorphism which contracts every tangent vector. To appear in <em>Groups, Geometry, and Dynamics</em>.</p>
+<h3><a class="link-style" href="https://arxiv.org/abs/2409.20545">Marked length spectrum rigidity for Anosov magnetic surfaces (with Valerio Assenza, Jacopo de Simoi, and Ivo Terek)</a> [2026]</h3>
+<p>We extend a rigidity theorem of Guillarmou, Lefeuvre, and Paternain to Anosov magnetic flows on surfaces. <a class="link-style" href="https://doi.org/10.1016/j.aim.2026.111091"><em>Advances in Mathematics</em> 500 (2026), 111091</a>.</p>
 
-<h3><a class = "link-style" href="https://arxiv.org/abs/2404.17726"> Magnetic flatness and E. Hopf's theorem for magnetic systems (with Valerio Assenza and Ivo Terek)</a> [2024] </h3>
-<p> Using the notion of magnetic curvature recently introduced by the first author, we extend E. Hopf's theorem to the setting of magnetic systems and study the notion of "magnetic flatness." To appear in <em>Communications in Mathematical Physics</em>.   </p>
+<h3><a class="link-style" href="https://arxiv.org/abs/2501.01923">Thermostats without conjugate points (with Javier Echevarría Cuesta)</a> [2026]</h3>
+<p>We extend Hopf's theorem to thermostats without conjugate points. For such a thermostat, the flow is projectively Anosov if and only if its Green bundles are everywhere transverse. We also construct a projectively Anosov thermostat on the two-torus that is not Anosov. <a class="link-style" href="https://doi.org/10.1017/etds.2026.10285"><em>Ergodic Theory and Dynamical Systems</em> 46 (2026), 1494–1520</a>.</p>
 
-<h3><a class = "link-style" href="https://arxiv.org/abs/2304.01372"> A positive proportion Livshits theorem (with Caleb Dilsavor)</a> [2024] </h3>
-<p> A generalization of the Livshits theorem using statistical information on orbits. <em>Proceedings of the American Mathematical Society</em>, (152) 11, 4729 - 4744 (2024). </p>
+<h3><a class="link-style" href="https://arxiv.org/abs/2602.00439">Finiteness of Totally Magnetic Hypersurfaces (with Ivo Terek)</a> [2026]</h3>
+<p>We extend a theorem of Filip, Fisher, and Lowe to magnetic systems. For a real-analytic magnetic system on a closed connected real-analytic manifold of dimension at least three, assume that the magnetic sectional curvature is negative at a fixed speed. If there are infinitely many closed totally magnetic hypersurfaces at that speed, then the magnetic field vanishes and the underlying manifold is an arithmetic hyperbolic manifold. <a class="link-style" href="https://doi.org/10.3842/SIGMA.2026.043"><em>SIGMA</em> 22 (2026), 043</a>.</p>
 
-<h3> <a class= "link-style" href="https://arxiv.org/abs/2306.07444">Codazzi tensor fields in reductive homogeneous spaces (with Ivo Terek)</a> [2023] </h3>
-<p> An extension of results by d'Atri on Codazzi tensors in the setting of reductive homogeneous spaces. <em>Results in Mathematics</em> (4) 79, 137. </p>
+<h3><a class="link-style" href="https://arxiv.org/abs/2504.17153">On the creation of conjugate points for thermostats (with Javier Echevarría Cuesta)</a> [2026]</h3>
+<p>We show that a thermostat on a closed oriented surface is projectively Anosov if the absence of conjugate points persists under small C² perturbations of the thermostat function. We also prove that a reversible projectively Anosov thermostat has no conjugate points on its non-wandering set. <a class="link-style" href="https://doi.org/10.1088/1361-6544/ae5569"><em>Nonlinearity</em> 39 (2026), 045003</a>.</p>
 
-<h3><a class = "link-style" href="https://arxiv.org/abs/2211.01865">Deformative Magnetic Marked Length Spectrum Rigidity </a> [2022] </h3>
-<p> A generalization of Guillemin-Kazhdan to the setting of magnetic flows. <em>Bulletin of the London Mathematical Society</em>, (6) 55, 3077 - 3096 (2023).  See the arXiv link above for a correction. </p>
+<h3><a class="link-style" href="https://arxiv.org/abs/2309.10882">A counterexample to marked length spectrum semi-rigidity (with Andrey Gogolev)</a> [2025]</h3>
+<p>Given a closed orientable negatively curved Riemannian surface, we show how to construct a perturbation such that each closed geodesic becomes longer, and yet there is no diffeomorphism which contracts every tangent vector. <a class="link-style" href="https://doi.org/10.4171/GGD/853"><em>Groups, Geometry, and Dynamics</em> (2025), published online first</a>.</p>
 
+<h3><a class="link-style" href="https://arxiv.org/abs/2404.17726">Magnetic flatness and E. Hopf's theorem for magnetic systems (with Valerio Assenza and Ivo Terek)</a> [2025]</h3>
+<p>Using the notion of magnetic curvature recently introduced by the first author, we extend E. Hopf's theorem to the setting of magnetic systems and study the notion of "magnetic flatness." <a class="link-style" href="https://doi.org/10.1007/s00220-024-05166-5"><em>Communications in Mathematical Physics</em> 406 (2025), 24</a>.</p>
 
+<h3><a class="link-style" href="https://arxiv.org/abs/2304.01372">A positive proportion Livshits theorem (with Caleb Dilsavor)</a> [2024]</h3>
+<p>A generalization of the Livshits theorem using statistical information on orbits. <a class="link-style" href="https://doi.org/10.1090/proc/16880"><em>Proceedings of the American Mathematical Society</em> 152 (2024), 4729–4744</a>.</p>
+
+<h3><a class="link-style" href="https://arxiv.org/abs/2306.07444">Codazzi tensor fields in reductive homogeneous spaces (with Ivo Terek)</a> [2024]</h3>
+<p>An extension of results by d'Atri on Codazzi tensors in the setting of reductive homogeneous spaces. <a class="link-style" href="https://doi.org/10.1007/s00025-024-02151-1"><em>Results in Mathematics</em> 79 (2024), 137</a>.</p>
+
+<h3><a class="link-style" href="https://arxiv.org/abs/2211.01865">Deformative Magnetic Marked Length Spectrum Rigidity</a> [2023]</h3>
+<p>A generalization of Guillemin-Kazhdan to the setting of magnetic flows. <a class="link-style" href="https://doi.org/10.1112/blms.12911"><em>Bulletin of the London Mathematical Society</em> 55 (2023), 3077–3096</a>. See the arXiv link above for a correction.</p>
 
 ## Unpublished
-
-<h3><a class = "link-style" href="https://arxiv.org/abs/2406.18735">  Anosov magnetic flows on surfaces (with Yumin Shen)</a> [2023] </h3>
-<p> Using the quotient bundle introduced by Wojtkowski, we give necessary and sufficient conditions for a magnetic flow on a closed, oriented surface to be Anosov (part of the OSU Cycle Program). </p>
 
 <h3> <a class = "link-style" href="/files/writeup.pdf">Mixing Times of Random Walks on Various Combinatorial Objects </a>[2018] </h3>
 <p>A write up for my REU during the summer of 2018.</p>
@@ -54,6 +58,27 @@ Here are a collection of papers and presentations I've done over the years.
 
 # Presentations
 
+<h3>A finite Livshits theorem and local length spectrum rigidity [2026]</h3>
+<p>Given at the <a class="link-style" href="https://sites.google.com/view/purdue-gga">Geometry and Geometric Analysis Seminar</a> at Purdue University on November 30, 2026.</p>
+
+<h3>Magnetic Marked Length Spectrum Rigidity [2026]</h3>
+<p>Given at the <a class="link-style" href="https://www.ams.org/meetings/sectional/2332_program_ss16.html">AMS Fall Eastern Sectional Meeting</a> at George Washington University on October 4, 2026, in the special session on Geometric and Topological Aspects of Dynamical Systems.</p>
+
+<h3>Magnetic Marked Length Spectrum Rigidity [2026]</h3>
+<p>Given at the <a class="link-style" href="https://planitpurple.northwestern.edu/event/636111">Dynamical Systems Seminar</a> at Northwestern University on January 20, 2026.</p>
+
+<h3>Gaussian thermostats and conjugate points [2026]</h3>
+<p>Given at Indiana University Indianapolis (formerly IUPUI).</p>
+
+<h3>Magnetic Marked Length Spectrum Rigidity [2025]</h3>
+<p>Given at the <a class="link-style" href="https://www.math.uic.edu/persisting_utilities/seminars/poster?seminar_id=8028">Geometry, Topology and Dynamics Seminar</a> at the University of Illinois Chicago on December 3, 2025.</p>
+
+<h3>Magnetic Marked Length Spectrum Rigidity [2025]</h3>
+<p>Given at the <a class="link-style" href="https://docs.google.com/document/d/1Wexd3zT6DIE8tV-E-u51Ho_MePtgXsQodGAY-blCGnw/edit">Geometry Seminar</a> at Rice University on October 22, 2025.</p>
+
+<h3>Dominated Splittings and Conjugate Points of Thermostats [2025]</h3>
+<p>Given at <a class="link-style" href="https://brin-mrc.umd.edu/resources/Schedules/Dynamics-Student-Days_schedule_v2-with-poster.pdf#page=10">Dynamics Students Days</a> at the Brin Mathematics Research Center, University of Maryland, on March 31, 2025.</p>
+
 <h3> Marked Length Spectrum Rigidity  [2024] </h3>
 <p> Given at the <a class = "link-style" href="https://u.osu.edu/ergodictheory/">OSU Ergodic Theory Seminar</a>.</p>
 
@@ -61,10 +86,10 @@ Here are a collection of papers and presentations I've done over the years.
 <p> A poster for the <a class = "link-style" href = "https://sites.northwestern.edu/dynamicsrtg/nuet-2024/">NUET Summer School</a> at Northwestern.</p>
 
 <h3> Marked Length Spectrum Rigidity [2024] </h3>
-<p> Given at the <a class = "link-style" href="https://math-cal.cloud.science.psu.edu/events/seminar/400%3Cbr%20/2024">Dynamical Systems Working Seminar</a> at Penn State.</p>
+<p> Given at the <a class = "link-style" href="https://calendar.math.psu.edu/math_cal/event.php?id=72258">Dynamical Systems Working Seminar</a> at Penn State.</p>
 
 <h3> A counterexample to a marked length spectrum semi-rigidity problem (2) [2024] </h3>
-<p> Given at the <a class = "link-style" href="https://www-math.umd.edu/dynamics-conference.html">semi-annual Workshop on Dynamical Systems and Related Topics</a> at Maryland.</p>
+<p> Given at the <a class = "link-style" href="https://www-math.umd.edu/2024-dynamics-conference/1109-titles-and-abstracts-2024.html">semi-annual Workshop on Dynamical Systems and Related Topics</a> at Maryland.</p>
 
 <h3>A Magnetic Hopf Theorem [2024] </h3>
 <p> Given at the "Dynamics Students Days" workshop in Maryland.</p>
@@ -82,7 +107,7 @@ Here are a collection of papers and presentations I've done over the years.
 <p> Given at the OSU student dynamics seminar.</p>
 
 <h3>Deformative Magnetic Marked Length Spectrum Rigidity (2)[2023] </h3>
-<p>My presentation for the <a class = "link-style" href = "https://sites.google.com/view/purdue-gga">Purdue Geometry and Geometric Analysis seminar</a>.</p>
+<p>My presentation for the <a class = "link-style" href = "https://sites.google.com/view/purdue-gga/past-semesters/fall-2023">Purdue Geometry and Geometric Analysis seminar</a>.</p>
 
 <h3>  A positive proportion Livshits theorem (2) [2023]</h3>
 <p> Given at the <a class = "link-style" href="https://sites.northwestern.edu/dynamicsrtg/summer-school-2023/">Northwestern summer school on dynamical systems</a>. </p>
