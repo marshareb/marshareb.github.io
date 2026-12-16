@@ -43,7 +43,7 @@ My papers are also listed on [Google Scholar](https://scholar.google.com/citatio
 <p>An extension of results by d'Atri on Codazzi tensors in the setting of reductive homogeneous spaces. <a class="link-style" href="https://doi.org/10.1007/s00025-024-02151-1"><em>Results in Mathematics</em> 79 (2024), 137</a>.</p>
 
 <h3><a class="link-style" href="https://arxiv.org/abs/2211.01865">Deformative Magnetic Marked Length Spectrum Rigidity</a> [2023]</h3>
-<p>A generalization of Guillemin-Kazhdan to the setting of magnetic flows. <a class="link-style" href="https://doi.org/10.1112/blms.12911"><em>Bulletin of the London Mathematical Society</em> 55 (2023), 3077–3096</a>. See the arXiv link above for a correction.</p>
+<p>A generalization of Guillemin-Kazhdan to the setting of magnetic flows. <a class="link-style" href="https://doi.org/10.1112/blms.12911"><em>Bulletin of the London Mathematical Society</em> 55 (2023), 3077–3096</a>. See also the <a class="link-style" href="https://doi.org/10.1112/blms.13195">published corrigendum</a>. The <a class="link-style" href="/files/mag.pdf">permanent preprint (PDF)</a> corrects the magnetic Carleman estimates in the original paper.</p>
 
 ## Unpublished
 
