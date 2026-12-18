@@ -45,17 +45,6 @@ My papers are also listed on [Google Scholar](https://scholar.google.com/citatio
 <h3><a class="link-style" href="https://arxiv.org/abs/2211.01865">Deformative Magnetic Marked Length Spectrum Rigidity</a> [2023]</h3>
 <p>A generalization of Guillemin-Kazhdan to the setting of magnetic flows. <a class="link-style" href="https://doi.org/10.1112/blms.12911"><em>Bulletin of the London Mathematical Society</em> 55 (2023), 3077–3096</a>. See also the <a class="link-style" href="https://doi.org/10.1112/blms.13195">published corrigendum</a>. The <a class="link-style" href="/files/mag.pdf">permanent preprint (PDF)</a> corrects the magnetic Carleman estimates in the original paper.</p>
 
-## Unpublished
-
-<h3> <a class = "link-style" href="/files/writeup.pdf">Mixing Times of Random Walks on Various Combinatorial Objects </a>[2018] </h3>
-<p>A write up for my REU during the summer of 2018.</p>
-
-<h3> <a class = "link-style" href="https://drive.google.com/file/d/0B7xRmSk2iyhedWp6ZmxzdTRDZHM/view?usp=sharing">Benford's Law and Voter Fraud </a>[2016] </h3>
-<p>A short article I worked on my sophomore year on Benford's law and voter fraud. I worked on the code.</p>
-
-<h3> <a class = "link-style" href="https://drive.google.com/file/d/0B7xRmSk2iyheZEhFWFhrZ1V6bEE/view?usp=sharing">A Survey on Continuum Random Trees For Undergraduates </a>[2016]</h3>
-<p>A short survey on the continuum random tree I wrote as a Freshman.</p>
-
 # Presentations
 
 <h3>A finite Livshits theorem and local length spectrum rigidity [2026]</h3>
